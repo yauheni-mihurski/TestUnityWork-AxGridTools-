@@ -1,0 +1,14 @@
+{
+    "name": "Core.Infrastructure",
+    "rootNamespace": "Core.Infrastructure",
+    "references": [ "Core.Configs", "Core.Interfaces", "Core.Models", "Core.Presenters", "Core.Services", "Core.States", "Core.Views", "Core.UseCases", "Game.Tools", "UnityEngine", "VContainer" ],
+    "precompiledReferences": [ "AxGridUnityTools" ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbdb3e2209540ca468ba89cce0ed0ed2, type: 3}
+  m_Name: SlotSymbolsConfig
+  m_EditorClassIdentifier: Core.Configs::Core.Configs.SlotSymbolsConfig
+  _symbols:
+  - id: 1
+    sprite: {fileID: -4515200834567942234, guid: 08c58143548e6394e957e318cb3b3ae9,
+      type: 3}
+  - id: 2
+    sprite: {fileID: -5703885264827876050, guid: 2b437c899c792f34f8d7680e0cf8a326,
+      type: 3}
+  - id: 3
+    sprite: {fileID: 4722943119452211797, guid: 26503c39b87f3f54d9b26765c66b3bc3,
+      type: 3}
+  - id: 4
+    sprite: {fileID: 2747640453822799586, guid: 950cbe55ffc84ea4db3d8438e172b924,
+      type: 3}
+  - id: 5
+    sprite: {fileID: 1232264133861299094, guid: 511961f48ccaa524da61970b532a76c0,
+      type: 3}
+  - id: 6
+    sprite: {fileID: -370585204933607025, guid: ef6fd61965f364d4faa8856297bb00f1,
+      type: 3}
+  _backgroundImage: {fileID: 21300000, guid: 1398e17886b0a454a8413c8f76ca721e, type: 3}
+  _backgroundImageColor: {r: 1, g: 0.8901961, b: 0, a: 1}
+  _reelEffectPrefab: {fileID: 7305185502956871417, guid: 85b062a5517cf8345bb6784ffbed4877,
+    type: 3}
+  _reelEffectScale: {x: 5, y: 5, z: 5}
+  _reelEffectPosition: {x: 0, y: 50, z: 0}
+  _reelStopEffectPrefab: {fileID: 8791802859087666345, guid: ae07f2a45f14a82428409cfe410e6002,
+    type: 3}

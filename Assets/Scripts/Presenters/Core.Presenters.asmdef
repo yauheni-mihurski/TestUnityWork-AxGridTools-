@@ -1,0 +1,15 @@
+{
+    "name": "Core.Presenters",
+    "rootNamespace": "Core.Presenters",
+    "references": [ "Core.Interfaces", "Core.Models", "Core.Views", "Core.UseCases", "UnityEngine", "R3.Unity", "UniTask" ],
+    "precompiledReferences": [ "AxGridUnityTools" ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

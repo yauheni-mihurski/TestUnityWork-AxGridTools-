@@ -1,0 +1,14 @@
+{
+    "name": "Core.Views",
+    "rootNamespace": "Core.Views",
+    "references": [ "Core.Interfaces", "UnityEngine", "UnityEngine.UI", "R3.Unity" ],
+    "precompiledReferences": [ "AxGridUnityTools" ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Core.States",
+    "rootNamespace": "Core.States",
+    "references": [ "UnityEngine" ],
+    "precompiledReferences": [ "AxGridUnityTools" ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
